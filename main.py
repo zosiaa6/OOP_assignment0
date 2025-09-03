@@ -1,7 +1,7 @@
 import numpy as np
 
 
-def add_two_integer_lists(a: list[int], b: list[int]) -> str:
+def add_two_integer_lists(a: list[int], b: list[int]) -> None:
     """
     Adds two lists of integers.
     a, b: lists of integers.
